@@ -45,7 +45,7 @@
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSedGMWk_5j9vuKFYqlyHlquNodJ5MBa7e7rzCRQpXBqIcviow/viewform",
     "price": "0",
     "priceCurrency": "EUR",
-    "availability": "https://schema.org/InStock",
+    "availability": "https://schema.org/SoldOut",
     "validFrom": "2026-10-01T00:00:00+02:00",
     "validThrough": "2026-11-10T23:59:00+01:00"
   },
@@ -77,11 +77,8 @@
     <a href="#dataset">your dataset</a>
     <a href="#schedule">schedule</a>
     <a href="#dates">dates</a>
-    <a href="#travel">travel</a>
     <a href="#conduct">conduct</a>
     <a href="#venue">venue</a>
-    <a href="#register" class="go">register</a>
-    <a href="#share">share</a>
     <a href="#organizers">organizers</a>
   </nav>
   <form class="prompt" autocomplete="off">
@@ -105,10 +102,13 @@
     <dt>WHEN</dt><dd>30 November and 1 December 2026</dd>
     <dt>WHERE</dt><dd>Graz, Austria</dd>
     <dt>COST</dt><dd>free, no participation fee</dd>
+    <dt>STATUS</dt><dd class="full">registration closed, fully booked</dd>
     <dt>MOTTO</dt><dd class="motto">Vibes and Checks<span class="cursor" aria-hidden="true"></span></dd>
   </dl>
-  <a class="button" href="#register">register --by <span class="by">10-november</span></a>
-  <p class="extended"><s>1 November</s> registration extended to 10 November</p>
+  <p class="team-room">Have a place? Find a team or team members in our Matrix team room.
+  The link is in the mail with your place.</p>
+  <p class="note">Registered but no place yet? We write to you by mail whether a place
+  becomes free. Expect more news soon.</p>
 </header>
 
 <main id="main">
@@ -219,6 +219,10 @@
   </table>
   </div>
   <p>Agents are welcome in every area. How you build is your choice.</p>
+  <p>After the event, we show the results here: the teams and what they built. We ask every
+  team to share its code under Apache-2.0 or MIT, in its own repository or under
+  <a href="https://github.com/crash-this">crash-this</a>. Copyright stays with the
+  authors.</p>
 
   <h3>Topics</h3>
   <p>Some examples of methods we would like to see:</p>
@@ -264,7 +268,7 @@
     <li>librarians</li>
     <li>designers</li>
   </ul>
-  <p>The list is not complete. If the event interests you, register.</p>
+  <p>The list is not complete.</p>
   <p>The most valuable thing you can bring is your team, or part of your lab, with a
   dataset and a problem you know well. If that is not possible, come on your own. You
   then bring something the room can work with: a skill, a dataset, or a problem. You do
@@ -287,11 +291,9 @@
   <p>A team that arrives with its question can spend the whole two days on hacking. A team
   has two to five people. Everybody registers alone; a team is accepted as a whole and
   comes as it has registered.</p>
-  <p>If you have no team yet, register anyway and say that you are looking for one. You
-  then get the link to a chat room where people find partners and teams. When you have a
-  team, add its name to your registration; you can change your registration until
-  10 November. On Monday, a pitch can still end with "we need", and you can join a team
-  there.</p>
+  <p>If you have no team yet, or your team needs more people, go to the team room on
+  Matrix. People find partners and teams there. The link is in the mail with your place.
+  On Monday, a pitch can still end with "we need", and you can join a team there.</p>
   <p>The teams work on different problems, but they share one room. Asking the team next
   to you, showing them what you have, and passing on a trick are part of the two days.
   The winners get small prizes and the attention of the room. Everybody else gets the
@@ -388,7 +390,7 @@
   <table>
     <tbody>
       <tr data-date="2026-11-04"><td class="date">4 November</td><td>confirmations for registrations until 1 November, with your support for travel and accommodation</td></tr>
-      <tr class="key" data-date="2026-11-10"><td class="date"><s>1 November</s> 10 November</td><td>registration closes, extended</td></tr>
+      <tr class="key" data-date="2026-11-10"><td class="date">10 November</td><td>registration closed</td></tr>
       <tr data-date="2026-11-11"><td class="date">11 November</td><td>confirmations for registrations until 10 November, with your support for travel and accommodation</td></tr>
       <tr data-date="2026-11-15"><td class="date">15 November</td><td>datasets published</td></tr>
       <tr data-date="2026-11-23"><td class="date">23 November</td><td>cluster accounts and access</td></tr>
@@ -399,22 +401,6 @@
   </table>
   </div>
   <p>All times are Central European Time (CET). A deadline ends at 23:59 on its day.</p>
-</section>
-
-<section id="travel">
-  <h2>Travel and accommodation</h2>
-  <p>Taking part is free of charge: there is no participation fee. You only need to make
-  sure that you can travel to Graz and stay for both days.</p>
-  <p>Everybody can ask for support for travel and accommodation, up to 150 EUR per person.
-  Support goes to people who cannot come without it.
-  Say in the registration where you travel from, what it costs, and whether you can come
-  without support. You get
-  your amount with the confirmation, so that you can book. If you register now, you get
-  it on 11 November. The money is paid after the event.</p>
-  <p>Support can cover the night from Monday to Tuesday if you come from outside Graz. It
-  can also cover the night from Sunday to Monday if you cannot reach Graz by 09:00 on
-  Monday otherwise, and the night from Tuesday to Wednesday if you cannot travel home
-  after 17:00 on Tuesday.</p>
 </section>
 
 <section id="conduct">
@@ -456,33 +442,6 @@
   Top floor, conference deck.</p>
   <p>The building is barrier-free, with a lift and automatic door openers. A second place
   for hacking is close by: the meeting and office rooms at Elisabethstraße 59/III.</p>
-</section>
-
-<section id="register">
-  <h2>Register</h2>
-  <div class="call">
-    <p class="deadline">open until <s>1 November</s> 10 November 2026, extended</p>
-    <p><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSedGMWk_5j9vuKFYqlyHlquNodJ5MBa7e7rzCRQpXBqIcviow/viewform" target="_blank" rel="noopener">open the registration form<span class="sr-only"> (opens in a new tab)</span></a></p>
-    <p>Register early. When places or travel money are short, earlier registrations and
-    teams with a dataset come first. Everybody else goes on a waiting list.</p>
-  </div>
-  <p>After the event, we show the results here: the teams and what they built. We ask every
-  team to share its code under Apache-2.0 or MIT, in its own repository or under
-  <a href="https://github.com/crash-this">crash-this</a>. Copyright stays with the
-  authors.</p>
-</section>
-
-<section id="share">
-  <h2>Share</h2>
-  <p>Know somebody who should be in the room? Copy the text below into a mail, a chat or a
-  post, or send the link.</p>
-  <pre class="share-text" id="share-text">CRASH, the Cultural Heritage Advanced Search Hackathon: two days of building and testing search tools on real cultural heritage data. Graz, 30 November and 1 December 2026. Free of charge, with support for travel and accommodation. Coding helps but is not required: bring a skill, a dataset or a problem. Register by 10 November: https://crash-this.github.io/</pre>
-  <p class="share-actions">
-    <button type="button" class="button alt" data-copy="share-text">copy text</button>
-    <button type="button" class="button alt" data-copy-link>copy link</button>
-    <button type="button" class="button alt" data-share hidden>share</button>
-  </p>
-  <p class="share-out note" aria-live="polite"></p>
 </section>
 
 <section id="organizers">
