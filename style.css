@@ -155,7 +155,7 @@ ul.cols { columns: 2; column-gap: 2rem; margin: 0 0 1rem; }
 ul.cols li { break-inside: avoid; }
 .day { border: 1px solid var(--line); padding: 0 1.2rem 0.4rem; margin: 1rem 0 1.4rem; }
 .day h3 { margin-top: 1rem; }
-.day td.time { color: var(--fg); }
+.day td.time { width: 1%; color: var(--fg); }
 .day tr.key td.time { color: var(--hot2); }
 
 
