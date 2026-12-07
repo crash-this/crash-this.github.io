@@ -218,7 +218,7 @@
       case "": case "clear": return "";
       case "help": return "commands: help, clear, manifesto, crash";
       case "manifesto": case "manifest": go("manifesto"); return "";
-      case "register": return "registration closed, fully booked.";
+      case "register": return "CRASH 2026 is over. A second edition is in preparation.";
       case "crash": crash(); return "";
       default: return line.trim() + ": command not found. try help";
     }
