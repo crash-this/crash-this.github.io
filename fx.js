@@ -213,12 +213,63 @@
     el.scrollIntoView({ behavior: still() ? "auto" : "smooth" });
   }
 
+  // The editions as folders: the front page is ~/crash, each edition ~/crash/<year>.
+  // A new edition gets its folder, a line here and data-edition on the <html> of its page.
+  var EDITIONS = ["2026"];
+  var NEXT = "next: the next CRASH is in preparation. no folder yet.";
+
+  function here() { return document.documentElement.getAttribute("data-edition"); }
+  function base() { return here() ? "../" : ""; }
+  function pwd(ed) { return "~/crash" + (ed ? "/" + ed : ""); }
+
+  function sections() {
+    return Array.prototype.map.call(document.querySelectorAll('.side nav a[href^="#"]'),
+      function (a) { return a.hash.slice(1); });
+  }
+
+  function ls() {
+    var list = here() ? ["../"] : EDITIONS.map(function (y) { return y + "/"; }).concat("next/");
+    return list.concat(sections()).join("  ");
+  }
+
+  function cd(arg) {
+    var ed = here(), part = null, parts;
+    arg = arg || "~";
+    if (arg.charAt(0) === "~" || arg.charAt(0) === "/") { ed = null; arg = arg.replace(/^[~\/]+/, ""); }
+    parts = arg.split("/").filter(Boolean);
+    for (var i = 0; i < parts.length; i++) {
+      var t = parts[i];
+      if (t === ".") continue;
+      if (t === "..") { ed = null; part = null; continue; }
+      if (!ed && t === "next") return NEXT;
+      if (!ed && EDITIONS.indexOf(t) !== -1) { ed = t; continue; }
+      if (i === parts.length - 1) { part = t; continue; }
+      return "cd: no such file or directory: " + arg;
+    }
+    if (ed !== here()) {
+      location.href = base() + (ed ? ed + "/" : "") + (part ? "#" + part : "");
+      return pwd(ed);
+    }
+    if (part) {
+      if (!document.getElementById(part)) return "cd: no such file or directory: " + part;
+      go(part);
+      return pwd(ed) + "#" + part;
+    }
+    scrollTo({ top: 0, behavior: still() ? "auto" : "smooth" });
+    return pwd(ed);
+  }
+
   function run(line) {
-    switch (line.trim().toLowerCase()) {
+    var words = line.trim().split(/\s+/), name = words[0].toLowerCase(), arg = words[1];
+    switch (name) {
       case "": case "clear": return "";
-      case "help": return "commands: help, clear, manifesto, crash";
-      case "manifesto": case "manifest": go("manifesto"); return "";
-      case "register": return "CRASH 2026 is over. A second edition is in preparation.";
+      case "help": return "commands: help, ls, cd, pwd, clear, manifesto, crash";
+      case "ls": case "dir": return ls();
+      case "cd": return cd(arg);
+      case "pwd": return pwd(here());
+      case "manifesto": case "manifest": if (document.getElementById("manifesto")) { go("manifesto"); return ""; }
+        return cd("~/manifesto");
+      case "register": return "CRASH 2026 is over. The next CRASH is in preparation.";
       case "crash": crash(); return "";
       default: return line.trim() + ": command not found. try help";
     }

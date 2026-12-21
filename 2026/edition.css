@@ -1,0 +1,6 @@
+/* CRASH 2026: the colours of this edition. Loaded after ../style.css. */
+:root {
+  --bg: #0a0d0b; --bg2: #111512; --fg: #d5ddd3; --dim: #7d8a7f; --line: #243028;
+  --hot: #3dff6e; --hot2: #ff3d81; --on-hot: #04140a; --glow: rgba(61, 255, 110, 0.45);
+  --todo: #5a4a00;
+}

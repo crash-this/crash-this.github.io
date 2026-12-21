@@ -244,3 +244,18 @@ article section:first-child { counter-increment: none; padding-top: 4.5rem; }
   a { color: #000; }
   * { text-shadow: none !important; box-shadow: none !important; }
 }
+
+/* Results: project cards */
+.team-room { font-family: var(--serif); font-size: 1.125rem; line-height: 1.55; letter-spacing: 0; }
+.projects { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.2rem 0; }
+.project { border: 1px solid var(--line); background: var(--bg2); padding: 1.1rem 1.3rem 1.2rem; display: flex; flex-direction: column; }
+.project .kicker { margin: 0 0 0.5rem; font: 0.8125rem/1.6 var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: 0.08em; }
+.project h3 { margin: 0 0 0.6rem; font: 400 1.6rem/1.15 var(--serif); color: var(--fg); }
+.project h3::before { content: none; }
+.project .by { margin: 0 0 0.8rem; color: var(--dim); font-size: 1rem; line-height: 1.5; }
+.project .desc { margin: 0 0 0.8rem; font-size: 1rem; line-height: 1.55; }
+.project .jury { margin: 0 0 0.9rem; padding-left: 0.9rem; border-left: 2px solid var(--line); font-style: italic; }
+.project .jury p { margin: 0; }
+.project .links { margin: auto 0 0; padding-top: 0.4rem; font: 0.875rem/1.6 var(--mono); }
+.project .links a { margin-right: 1rem; }
+@media (max-width: 760px) { .projects { grid-template-columns: 1fr; } }
