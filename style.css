@@ -133,6 +133,7 @@ p { margin: 0 0 1rem; }
 .track .prize { margin: auto 0 0; padding-top: 0.6rem; font: 0.875rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: 0.08em; }
 .track:first-child .prize { color: var(--hot2); }
 .track:last-child .prize { color: var(--hot); }
+.tracks + .all-projects { margin-top: 3.5rem; }
 
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; margin: 0.6rem 0 1.2rem; font-size: 1rem; }
